@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RPG — Mesas e personagens</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=IBM+Plex+Mono:wght@400;500&family=Spectral:wght@300&display=swap" rel="stylesheet">
+<style>
+  :root{--breu:#121516;--liquen:#7C8C6B;--nevoa:#C6C9C1;--fraca:#8A9089;--ouro:#C9A227;--linha:rgba(198,201,193,.14)}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--breu);color:var(--nevoa);font-family:'Spectral',Georgia,serif;font-weight:300;line-height:1.7}
+  main{max-width:720px;margin:0 auto;padding:clamp(60px,12vw,120px) clamp(20px,5vw,40px)}
+  .eyebrow{font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--liquen)}
+  h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(38px,7vw,60px);line-height:1;margin:.3em 0 .5em;color:#E9EAE5}
+  h2{font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--liquen);margin:3em 0 1em}
+  a.card{display:block;text-decoration:none;color:inherit;border-top:1px solid var(--linha);padding:22px 0 22px 24px;position:relative;transition:padding-left .2s ease}
+  a.card:last-of-type{border-bottom:1px solid var(--linha)}
+  a.card::before{content:"";position:absolute;left:0;top:32px;width:7px;height:7px;border:1px solid var(--ouro);transform:rotate(45deg)}
+  a.card:hover,a.card:focus-visible{padding-left:34px}
+  a.card:focus-visible{outline:1px solid var(--ouro);outline-offset:4px}
+  .nome{font-family:'Cormorant Garamond',serif;font-size:26px;color:#E9EAE5}
+  .desc{font-size:15px;color:var(--fraca)}
+  @media (prefers-reduced-motion:reduce){a.card{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">Campanhas</div>
+  <h1>RPG</h1>
+
+  <h2>D&amp;D 5.5 · Mesa Elder</h2>
+  <a class="card" href="5.5/mesa-elder/medet-p-hxizi/">
+    <div class="nome">Medet P. Hxizi</div>
+    <div class="desc">Guardião · Humano · Guia do Reino de Baen</div>
+  </a>
+</main>
+</body>
+</html>
